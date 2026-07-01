@@ -1,0 +1,210 @@
+/* Portfolio-Seite: Intro + rotierendes Fließband */
+
+.portfolio-intro {
+  padding: 64px 0 32px;
+  text-align: center;
+}
+
+.portfolio-intro h1 { max-width: 20ch; margin-left: auto; margin-right: auto; }
+
+.portfolio-intro p {
+  max-width: 56ch;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* Fließband */
+.belt-wrapper {
+  position: relative;
+  margin: 24px 0 72px;
+  padding: 60px 0;
+}
+
+.belt-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.belt-track {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  width: max-content;
+  padding: 0 32px;
+  animation: belt-scroll 55s linear infinite;
+}
+
+.belt-viewport:hover .belt-track {
+  animation-play-state: paused;
+}
+
+@keyframes belt-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.product-card {
+  flex: 0 0 240px;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(6px) saturate(1.2);
+  -webkit-backdrop-filter: blur(6px) saturate(1.2);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+  text-align: center;
+  transform: scale(0.85);
+  transition: transform 0.15s ease-out, box-shadow 0.2s ease;
+  will-change: transform;
+}
+
+.product-card:hover {
+  box-shadow: 0 16px 34px rgba(62, 42, 29, 0.2);
+}
+
+.product-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: rgba(251, 243, 228, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.product-add {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: var(--color-terracotta);
+  color: var(--color-cream);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.product-add:hover {
+  background: var(--color-coral);
+  transform: scale(1.1);
+}
+
+.product-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.product-info {
+  padding: 14px 16px 20px;
+  border-top: 3px solid var(--color-sage);
+}
+
+.product-name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+.product-price {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-terracotta);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .belt-track { animation: none; }
+}
+
+@media (max-width: 600px) {
+  .product-card { flex-basis: 190px; }
+  .belt-track { gap: 36px; }
+}
+
+/* Spotlight */
+.spotlight { padding: 24px 0 72px; text-align: center; }
+
+.spotlight .eyebrow { display: block; }
+
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-top: 36px;
+  text-align: left;
+}
+
+.spotlight-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+
+.spotlight-image {
+  background: var(--color-cream-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.spotlight-image img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+.spotlight-info { padding: 24px 24px 24px 6px; display: flex; flex-direction: column; }
+
+.spotlight-info p { font-size: 0.95rem; flex-grow: 1; }
+
+.spotlight-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 0.6em;
+}
+
+.spotlight-price {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-terracotta);
+  font-size: 1.1rem;
+}
+
+.spotlight-add { padding: 0.6em 1.2em; font-size: 0.92rem; }
+
+/* Versand-Infos */
+.shipping-info { padding: 24px 0 88px; }
+
+.shipping-inner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  text-align: center;
+}
+
+.shipping-item {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 28px 22px;
+  box-shadow: var(--shadow-soft);
+}
+
+.shipping-icon { font-size: 2rem; display: inline-block; margin-bottom: 0.4em; }
+
+.shipping-item p { font-size: 0.92rem; margin: 0; }
+
+@media (max-width: 760px) {
+  .spotlight-card { grid-template-columns: 1fr; }
+  .spotlight-info { padding: 20px; }
+  .spotlight-grid { grid-template-columns: 1fr; }
+  .shipping-inner { grid-template-columns: 1fr; }
+}

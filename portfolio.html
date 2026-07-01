@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio – Zaubermaus</title>
+<meta name="description" content="Alle handbemalten Holzbäume und Waldorf-Figuren von Zaubermaus im Überblick.">
+<link rel="icon" href="image/Landingpage/Logo.jpeg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="image/Landingpage/Logo.jpeg" alt="Zaubermaus Logo" class="logo-img">
+      <span class="logo-word">Zaubermaus</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="herstellung.html">Herstellung</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="cart-button" id="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart-modal">
+        <span class="cart-icon" aria-hidden="true">🛒</span>
+        <span class="cart-label">Bezahlen</span>
+        <span class="cart-count" id="cart-count" hidden>0</span>
+      </button>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="portfolio-intro">
+    <div class="container">
+      <span class="eyebrow">Unser Portfolio</span>
+      <h1>Bäume, Sträucher &amp; kleine Waldbewohner</h1>
+      <p>
+        Ein Ausschnitt aus unserer Werkstatt – jedes Stück einzeln gesägt, geschliffen
+        und mit speichelechter Farbe von Hand bemalt. Bewege den Mauszeiger über das
+        Fließband, um es anzuhalten und dir ein Stück in Ruhe anzusehen.
+      </p>
+    </div>
+  </section>
+
+  <section class="belt-wrapper">
+    <div class="belt-viewport">
+      <div class="belt-track" id="belt-track"></div>
+    </div>
+  </section>
+
+  <section class="spotlight">
+    <div class="container reveal">
+      <span class="eyebrow">Besonders beliebt</span>
+      <h2>Zwei Lieblingsstücke aus der Werkstatt</h2>
+      <div class="spotlight-grid">
+        <article class="spotlight-card">
+          <div class="spotlight-image">
+            <img src="image/Portfolio/SetBäumeObst1.jpeg" alt="Set aus zwei handbemalten Obstbäumen">
+          </div>
+          <div class="spotlight-info">
+            <h3>Set Bäume Obst 1</h3>
+            <p>Zwei Obstbäume im Duo – einer mit Orangen, einer mit Birnen bemalt. Zusammen ergeben sie schon eine kleine Streuobstwiese fürs Kinderzimmer.</p>
+            <div class="spotlight-footer">
+              <span class="spotlight-price">13,00 €</span>
+              <button class="btn btn-primary spotlight-add" type="button" data-name="Set Bäume Obst 1" data-price="13">In den Warenkorb</button>
+            </div>
+          </div>
+        </article>
+        <article class="spotlight-card">
+          <div class="spotlight-image">
+            <img src="image/Portfolio/Höhle.jpeg" alt="Handbemalte Höhle aus Holz">
+          </div>
+          <div class="spotlight-info">
+            <h3>Höhle</h3>
+            <p>Ob Fuchsbau oder Bärenhöhle – die Höhle ist der geheime Rückzugsort jeder Waldlandschaft und lässt sich mit jedem Tier neu erzählen.</p>
+            <div class="spotlight-footer">
+              <span class="spotlight-price">13,00 €</span>
+              <button class="btn btn-primary spotlight-add" type="button" data-name="Höhle" data-price="13">In den Warenkorb</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="shipping-info">
+    <div class="container shipping-inner reveal">
+      <div class="shipping-item">
+        <span class="shipping-icon" aria-hidden="true">📦</span>
+        <h3>Versand</h3>
+        <p>Pauschal 4,90 € innerhalb Deutschlands, versandkostenfrei ab 60 € Bestellwert.</p>
+      </div>
+      <div class="shipping-item">
+        <span class="shipping-icon" aria-hidden="true">⏱️</span>
+        <h3>Lieferzeit</h3>
+        <p>In der Regel 3–5 Werktage nach Zahlungseingang, da jedes Stück auf Bestand gefertigt wird.</p>
+      </div>
+      <div class="shipping-item">
+        <span class="shipping-icon" aria-hidden="true">🎁</span>
+        <h3>Verpackung</h3>
+        <p>Handverpackt in Recyclingkarton, ganz ohne Plastik.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="image/Landingpage/Logo.jpeg" alt="Zaubermaus Logo" class="footer-logo">
+      <p>Handgefertigtes Holzspielzeug im Waldorf-Stil.</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="portfolio.html">Portfolio</a>
+      <a href="herstellung.html">Herstellung</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+  </div>
+
+  <div class="container footer-legal">
+    <h3>Impressum</h3>
+    <p>
+      Angaben gemäß § 5 TMG<br>
+      Veronika Lex<br>
+      Lindenweg 4<br>
+      79100 Freiburg im Breisgau
+    </p>
+    <p>
+      Kontakt: <a href="mailto:veronika@lexhome.de">veronika@lexhome.de</a><br>
+      Kleinunternehmer gemäß § 19 UStG – keine Ausweisung der Umsatzsteuer.
+    </p>
+    <p>Verantwortlich für den Inhalt gemäß § 55 Abs. 2 RStV: Veronika Lex (Anschrift wie oben).</p>
+  </div>
+
+  <p class="footer-copy">© 2026 Zaubermaus. Alle Bäume von Hand gefertigt.</p>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay">
+  <div class="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cart-modal-title" id="cart-modal">
+    <div class="cart-modal-header">
+      <h2 id="cart-modal-title">Dein Warenkorb</h2>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Warenkorb schließen">×</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="cart-empty">Dein Warenkorb ist noch leer.</p>
+    </div>
+    <div class="cart-summary">
+      <span>Gesamtsumme</span>
+      <span id="cart-total">0,00 €</span>
+    </div>
+    <div class="cart-payment" id="cart-payment" hidden>
+      <div id="paypal-button-container"></div>
+      <p class="cart-payment-note">Sichere Zahlung über PayPal. Fragen zur Bestellung? <a href="mailto:veronika@lexhome.de">Schreib uns eine E-Mail</a>.</p>
+    </div>
+  </div>
+</div>
+
+<!-- TODO: "sb" ist Paypals Test-Client-ID. Vor dem Livegang durch die echte Client-ID
+     aus eurem PayPal-Business-Konto ersetzen (developer.paypal.com -> Apps & Zugangsdaten). -->
+<script src="https://www.paypal.com/sdk/js?client-id=sb&currency=EUR&intent=capture"></script>
+<script src="js/main.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/portfolio.js"></script>
+<script src="js/reveal.js"></script>
+</body>
+</html>

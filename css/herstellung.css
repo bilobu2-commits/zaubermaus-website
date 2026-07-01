@@ -1,0 +1,115 @@
+/* Herstellung-Seite: Prozessschritte mit Bild/Video neben Text */
+
+.process-intro {
+  padding: 64px 0 24px;
+  text-align: center;
+}
+
+.process-intro h1 { max-width: 20ch; margin-left: auto; margin-right: auto; }
+
+.process-intro p {
+  max-width: 56ch;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+.process-intro p.material-note {
+  font-style: italic;
+  color: var(--color-brown);
+  font-size: 0.95rem;
+}
+
+.process-step {
+  padding: 48px 0;
+}
+
+.process-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.process-step.reverse .process-inner {
+  grid-template-columns: 1fr 1fr;
+}
+
+.process-step.reverse .process-media { order: 2; }
+.process-step.reverse .process-text { order: 1; }
+
+.process-media {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  aspect-ratio: 4 / 3;
+}
+
+.process-media img,
+.process-media video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.step-number {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--color-cream);
+  background: var(--color-terracotta);
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin-bottom: 0.8em;
+}
+
+.process-text p { max-width: 48ch; font-size: 1.02rem; }
+
+.process-final {
+  background: var(--color-cream-soft);
+  padding: 72px 0 84px;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.process-final-inner p {
+  max-width: 48ch;
+  margin: 0.6em auto 1.8em;
+  font-size: 1.05rem;
+}
+
+.maker-quote {
+  padding: 56px 0 80px;
+  text-align: center;
+}
+
+.maker-quote blockquote {
+  max-width: 56ch;
+  margin: 0 auto;
+}
+
+.maker-quote p {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: clamp(1.2rem, 2.6vw, 1.6rem);
+  color: var(--color-brown-dark);
+  margin-bottom: 0.6em;
+}
+
+.maker-quote footer {
+  font-weight: 700;
+  color: var(--color-terracotta);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 800px) {
+  .process-inner,
+  .process-step.reverse .process-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .process-step.reverse .process-media,
+  .process-step.reverse .process-text {
+    order: initial;
+  }
+}
